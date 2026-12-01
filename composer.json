@@ -13,7 +13,7 @@
         "php": "^8.2",
         "laravel/framework": "^11.0|^12.0|^13.0",
         "intervention/image": "^2.7",
-        "ksubileau/color-thief-php": "^2.0",
+        "ksubileau/color-thief-php": "^3.0",
         "psr/http-message": "^1.1|^2.0",
         "guzzlehttp/guzzle": "^7.4"
     },
